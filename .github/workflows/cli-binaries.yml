@@ -48,7 +48,7 @@ jobs:
       - name: Smoke test
         run: target/${{ matrix.target }}/release/${{ matrix.exe }} --version
       - name: Upload binary as a workflow artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: tptbio-${{ matrix.target }}
           path: target/${{ matrix.target }}/release/${{ matrix.exe }}
