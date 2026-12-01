@@ -57,7 +57,7 @@ libm = "0.2"
 clap = { version = "4.6", features = ["derive"] }
 pyo3 = { version = "0.30", default-features = false, features = ["macros", "abi3-py39"] }
 image = { version = "0.25", default-features = false, features = ["png", "tiff"] }
-tiff = "0.9"
+tiff = "0.11"
 ndarray = "0.17"
 quick-xml = "0.41"
 serde = { version = "1", features = ["derive"] }
