@@ -38,7 +38,7 @@ jobs:
           sccache: "false"
           manylinux: auto
       - name: Upload wheels as workflow artifacts
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: wheels-${{ matrix.os }}
           path: bindings/tpt-bio-py/dist/*.whl

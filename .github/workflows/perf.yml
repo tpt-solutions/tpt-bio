@@ -41,7 +41,7 @@ jobs:
           echo "This job is informational. A failed or slow run does not block anything."
       - name: Upload tpt-benchmark output
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: tpt-benchmark-parsers-${{ github.run_number }}
           path: target/tpt-benchmark/
