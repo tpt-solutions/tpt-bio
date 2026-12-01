@@ -61,7 +61,7 @@ tiff = "0.9"
 ndarray = "0.17"
 quick-xml = "0.41"
 serde = { version = "1", features = ["derive"] }
-toml = "0.8"
+toml = "1.2"
 clap_complete = "4.5"
 clap_mangen = "0.2"
 proptest = "1"
